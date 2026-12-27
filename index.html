@@ -150,14 +150,14 @@ nav a svg.fa{width:18px;height:18px;color:var(--r)}nav a.on{background:#fbeaea;c
  #cartBtn{order:2}#userBtn{order:3}
  nav a{padding:9px 12px;font-size:.88rem;font-weight:600}nav a svg.fa{display:none}
 }
-/* ===== bandeau fin (environ 0,5 cm) ===== */
-.ticker{position:relative;display:flex;align-items:center;height:20px;overflow:hidden;margin:0 14px 8px;border-radius:20px;color:#fbeedc;background:linear-gradient(90deg,#1d0807,#5a1010 50%,#1d0807);box-shadow:inset 0 0 0 1px #e8b86455,0 4px 12px #3b101030}
-.rail{flex:1;display:flex;overflow:hidden;white-space:nowrap;line-height:20px;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
-.rail>div{display:flex;flex:none;animation:defile 30s linear infinite}.ticker:hover .rail>div{animation-play-state:paused}
-.rail span{display:inline-flex;align-items:center;gap:6px;padding-left:16px;font-weight:600;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase}
-.rail span svg.fa{width:11px;height:11px;color:#f2c572}.rail span::after{content:"";width:4px;height:4px;rotate:45deg;background:#e8b864;margin-left:10px}
-.ticker button{flex:none;position:relative;width:16px;height:16px;margin-right:2px;border:0;border-radius:50%;background:#ffffff1f;color:#fbeedc;display:grid;place-items:center;cursor:pointer}
-.ticker button::after{content:"";position:absolute;inset:-8px}.ticker button svg.fa{width:8px;height:8px}
+/* ===== bandeau (environ 0,75 cm) ===== */
+.ticker{position:relative;display:flex;align-items:center;height:28px;overflow:hidden;margin:0 14px 8px;border-radius:20px;color:#fbeedc;background:linear-gradient(90deg,#1d0807,#5a1010 50%,#1d0807);box-shadow:inset 0 0 0 1px #e8b86455,0 4px 12px #3b101030}
+.rail{flex:1;display:flex;overflow:hidden;white-space:nowrap;line-height:28px;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.rail>div{display:flex;flex:none;animation:defile 45s linear infinite}.ticker:hover .rail>div{animation-play-state:paused}
+.rail span{display:inline-flex;align-items:center;gap:6px;padding-left:16px;font-weight:600;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase}
+.rail span svg.fa{width:13px;height:13px;color:#f2c572}.rail span::after{content:"";width:4px;height:4px;rotate:45deg;background:#e8b864;margin-left:10px}
+.ticker button{flex:none;position:relative;width:21px;height:21px;margin-right:4px;border:0;border-radius:50%;background:#ffffff1f;color:#fbeedc;display:grid;place-items:center;cursor:pointer}
+.ticker button::after{content:"";position:absolute;inset:-8px}.ticker button svg.fa{width:11px;height:11px}
 @keyframes defile{to{transform:translateX(-100%)}}
 .hero{margin:0 10px;border-radius:28px}
 section,footer{scroll-margin-top:92px}
@@ -193,6 +193,10 @@ section,footer{scroll-margin-top:92px}
 .tables input:disabled+span{opacity:.35;cursor:not-allowed}
 .zones label:focus-within span,.opts label:focus-within span,.tables label:focus-within span{outline:2px solid #1b1716}
 #toast{position:fixed;inset:auto;left:50%;top:16px;transform:translateX(-50%);margin:0;border:0;border-radius:16px;background:#1d1110;color:#fff;padding:12px 20px;width:max-content;max-width:92vw;box-shadow:0 14px 34px #0006;font-size:.9rem}
+
+/* ===== noms des plats : bordeaux ===== */
+.card .body h3{color:#7a1a14;font-size:1.3rem;font-weight:800;line-height:1.25}
+.day p{color:#ffe3a6;font-weight:600;font-size:1.1rem}
 </style>
 </head>
 <body>
